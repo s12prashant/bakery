@@ -33,7 +33,10 @@ export default function App() {
           </div>
           <div className="relative">
             <div className="aspect-square bg-beige rounded-xl flex items-center justify-center">
-              <span className="text-cocoa text-sm">Hero Image</span>
+              <img
+        src="https://i.pinimg.com/1200x/b4/93/d4/b493d46825a17290803c5994bddacc5a.jpg"
+        style={{ width: "550px", borderRadius: "10px" }}
+             />
             </div>
           </div>
         </div>
@@ -74,22 +77,38 @@ export default function App() {
           </div>
           <div className="grid sm:grid-cols-2 md:grid-cols-4 gap-8">
             {[
-              { name: "Sourdough", description: "Naturally fermented", category: "Breads" },
-              { name: "Croissants", description: "Buttery and flaky", category: "Pastries" },
-              { name: "Focaccia", description: "Herb-infused artisan bread", category: "Breads" },
-              { name: "Danish", description: "Sweet morning pastries", category: "Pastries" },
-              { name: "Baguette", description: "Classic French bread", category: "Breads" },
-              { name: "Scones", description: "Traditional afternoon treats", category: "Pastries" },
-              { name: "Multigrain", description: "Wholesome and hearty", category: "Breads" },
-              { name: "Tarts", description: "Seasonal fruit selections", category: "Desserts" }
+              { name: "Sourdough", description: "Naturally fermented", category: "Breads" ,image: "https://i.pinimg.com/736x/76/70/72/7670725242958f985ca783603f2b6bc7.jpg"
+   },
+              { name: "Croissants", description: "Buttery and flaky", category: "Pastries"  ,image: "https://i.pinimg.com/1200x/b3/f9/8a/b3f98ae0b6710dcc419a8b3e476b4f3d.jpg"},
+              { name: "Focaccia", description: "Herb-infused artisan bread", category: "Breads" ,image: "https://i.pinimg.com/1200x/7e/fb/5e/7efb5e9d31b88264161922c22bccdc37.jpg"},
+              { name: "Danish", description: "Sweet morning pastries", category: "Pastries",image: "https://i.pinimg.com/1200x/8a/6e/a5/8a6ea5176bcd51aeaec4058dfa62f955.jpg" },
+              { name: "Baguette", description: "Classic French bread", category: "Breads",image: "https://i.pinimg.com/1200x/e4/de/00/e4de002b596766d0dada6f1c164847c6.jpg" },
+              { name: "Scones", description: "Traditional afternoon treats", category: "Pastries" ,image: "https://i.pinimg.com/1200x/f8/89/cd/f889cd8a299e2c23660dcf76151f0fad.jpg"},
+              { name: "Cheese cake", description: "Mordern art pastries", category: "Pastries" ,image: "https://i.pinimg.com/736x/29/c9/79/29c979f59e3baeffa11459e768022e60.jpg"},
+              { name: "Multigrain", description: "Wholesome and hearty", category: "Breads" ,image: "https://i.pinimg.com/1200x/63/90/91/639091560f061c862009f6932872a7a2.jpg"},
             ].map((item, index) => (
               <div key={index} className="text-center">
-                <div className="aspect-square bg-beige rounded-lg mb-4 flex items-center justify-center">
-                  <span className="text-cocoa text-xs">{item.category}</span>
-                </div>
-                <h4 className="font-serif text-lg text-espresso mb-1">{item.name}</h4>
-                <p className="font-sans text-sm text-cocoa">{item.description}</p>
-              </div>
+  <div className="aspect-square rounded-lg mb-4 overflow-hidden">
+    <img
+      src={item.image}
+      alt={item.name}
+      className="w-full h-full object-cover"
+    />
+  </div>
+
+  <span className="text-cocoa text-xs uppercase tracking-wider">
+    {item.category}
+  </span>
+
+  <h4 className="font-serif text-lg text-espresso mt-1">
+    {item.name}
+  </h4>
+
+  <p className="font-sans text-sm text-cocoa">
+    {item.description}
+  </p>
+</div>
+
             ))}
           </div>
         </div>
@@ -113,7 +132,9 @@ export default function App() {
             </div>
             <div className="relative">
               <div className="aspect-[4/5] bg-cream rounded-xl flex items-center justify-center">
-                <span className="text-cocoa text-sm">Story Image</span>
+          <img
+        src="https://i.pinimg.com/736x/15/9b/d4/159bd44c7b32f47a22b0881f434caa30.jpg"
+             />
               </div>
             </div>
           </div>
